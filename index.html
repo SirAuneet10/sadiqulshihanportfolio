@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadiqul Tamzid Shihan — Customer Support & Social Media Strategist</title>
+<meta name="description" content="Portfolio of Md. Sadiqul Tamzid Shihan — customer support, e-commerce operations and social media campaign support, based in Dhaka, Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#2d3b1c;        /* page background: Dark Olive Green */
+  --olive-deep:#232e15;   /* darker panels */
+  --olive-ink:#1d2611;    /* text on white */
+  --olive-soft:#6b7a52;   /* lines, muted */
+  --sage:#d9e0c4;         /* light tint */
+  --white:#ffffff;
+  --cream:#f8f7f1;
+  --muted:rgba(255,255,255,.74);
+  --line:rgba(255,255,255,.22);
+  --radius:28px;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--olive);color:var(--white);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+section{padding:110px 0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.01em}
+h1{font-size:clamp(3rem,7.4vw,6.4rem)}
+h2{font-size:clamp(2.3rem,4.8vw,4rem)}
+h3{font-size:1.7rem}
+em{font-style:italic;color:var(--sage)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:22px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--white)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:.98rem;transition:transform .25s,background .25s,color .25s;border:1.5px solid var(--white)}
+.btn svg{width:16px;height:16px;transition:transform .25s}
+.btn:hover svg{transform:translate(3px,-3px)}
+.btn-solid{background:var(--white);color:var(--olive-ink)}
+.btn-solid:hover{background:var(--sage)}
+.btn-ghost:hover{background:var(--white);color:var(--olive-ink)}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;padding:16px 0;transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(35,46,21,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-family:var(--serif);font-size:1.7rem;letter-spacing:-.01em}
+.logo span{color:var(--sage);font-style:italic}
+.links{display:flex;gap:34px;font-size:.95rem;font-weight:500}
+.links a{opacity:.82;position:relative}
+.links a:hover{opacity:1}
+.links a::after{content:"";position:absolute;left:0;bottom:-5px;width:0;height:1.5px;background:var(--white);transition:width .25s}
+.links a:hover::after{width:100%}
+.nav .btn{padding:11px 20px;font-size:.9rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:6px auto;transition:.3s}
+
+/* hero */
+.hero{padding:60px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.hero-copy{padding-bottom:80px}
+.hero .lead{margin:28px 0 38px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);font-size:.85rem;margin-bottom:30px;background:rgba(255,255,255,.06)}
+.avail i{width:8px;height:8px;border-radius:50%;background:#d8f08a;box-shadow:0 0 0 0 rgba(216,240,138,.7);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(216,240,138,0)}100%{box-shadow:0 0 0 0 rgba(216,240,138,0)}}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:240px 240px 0 0;background:var(--olive-deep);overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.chip{position:absolute;background:var(--white);color:var(--olive-ink);padding:12px 18px;border-radius:18px;font-size:.85rem;font-weight:600;box-shadow:0 14px 40px rgba(30,38,18,.25);line-height:1.3}
+.chip small{display:block;font-weight:500;opacity:.65;font-size:.74rem}
+.hero-visual{position:relative}
+.chip.a{left:-34px;top:34%;animation:float 6s ease-in-out infinite}
+.chip.b{right:-14px;bottom:16%;animation:float 6s ease-in-out -3s infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* image fallback */
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 14px,transparent 14px 28px),var(--olive-deep);color:rgba(255,255,255,.75);font-size:.82rem;height:100%;width:100%}
+.ph b{font-family:var(--serif);font-weight:400;font-size:3.4rem;color:#fff;line-height:1}
+.ph code{background:rgba(255,255,255,.14);padding:3px 9px;border-radius:6px;font-size:.78rem}
+
+/* stats */
+.stats{background:var(--white);color:var(--olive-ink);padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:46px 30px;border-right:1px solid #e4e7d8}
+.stat:last-child{border-right:0}
+.stat b{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5vw,4.2rem);line-height:1;display:block;color:var(--olive)}
+.stat span{font-size:.95rem;opacity:.8}
+
+/* marquee */
+.marquee{overflow:hidden;border-bottom:1px solid var(--line);padding:26px 0;background:var(--olive-deep)}
+.track{display:flex;gap:54px;width:max-content;animation:scroll 38s linear infinite}
+.track span{font-family:var(--serif);font-size:1.9rem;white-space:nowrap;display:flex;align-items:center;gap:54px}
+.track span::after{content:"✳";font-size:1rem;color:var(--sage)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.about-img{aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;background:var(--olive-deep)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about p{color:var(--muted);margin-top:22px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 30px;margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.facts dt{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-weight:700}
+.facts dd{font-size:1rem}
+
+/* services */
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);color:var(--olive-ink);border-radius:var(--radius);padding:38px 34px;display:flex;flex-direction:column;gap:16px;transition:transform .35s}
+.card:hover{transform:translateY(-8px)}
+.card .num{font-family:var(--serif);font-size:1.1rem;color:var(--olive-soft)}
+.card .icon{width:56px;height:56px;border-radius:16px;background:var(--sage);display:grid;place-items:center}
+.card .icon svg{width:26px;height:26px;stroke:var(--olive-deep);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card p{font-size:.97rem;opacity:.82}
+.card ul{margin-top:auto;padding-top:18px;border-top:1px solid #e4e7d8;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--cream);border:1px solid #e4e7d8}
+
+/* experience */
+.exp{background:var(--olive-deep)}
+.exp-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px}
+.exp-side{position:sticky;top:120px;align-self:start}
+.role{margin-top:30px;padding:26px;border:1px solid var(--line);border-radius:22px}
+.role b{display:block;font-size:1.1rem}
+.role span{display:block;color:var(--muted);font-size:.92rem}
+.role .tag{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;background:var(--white);color:var(--olive-ink);font-size:.78rem;font-weight:700}
+.duties li{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.duties li:first-child{border-top:1px solid var(--line)}
+.duties i{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--sage)}
+.duties p{font-size:1.06rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.step{padding:36px 28px;border-right:1px solid var(--line);transition:background .3s}
+.step:last-child{border-right:0}
+.step:hover{background:rgba(255,255,255,.08)}
+.step i{font-family:var(--serif);font-style:italic;font-size:2.6rem;color:var(--sage);display:block;margin-bottom:40px}
+.step h3{font-size:1.5rem;margin-bottom:10px}
+.step p{font-size:.93rem;color:var(--muted)}
+
+/* skills */
+.skills{background:var(--white);color:var(--olive-ink)}
+.skills .eyebrow{color:var(--olive)}
+.skills .eyebrow::before{background:var(--olive)}
+.skills em{color:var(--olive)}
+.skill-rows{border-top:1px solid #dfe3d2}
+.skill-row{display:grid;grid-template-columns:260px 1fr;gap:30px;padding:28px 0;border-bottom:1px solid #dfe3d2;align-items:center}
+.skill-row h3{font-size:1.6rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills span{padding:9px 16px;border-radius:999px;border:1px solid #cfd5bd;font-size:.88rem;font-weight:500;transition:.25s}
+.pills span:hover{background:var(--olive);color:#fff;border-color:var(--olive)}
+
+/* education */
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.edu{border:1px solid var(--line);border-radius:var(--radius);padding:38px;background:rgba(255,255,255,.05)}
+.edu .yr{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--white);color:var(--olive-ink);font-size:.78rem;font-weight:700;margin-bottom:22px}
+.edu h3{font-size:1.9rem;margin-bottom:10px}
+.edu p{color:var(--muted);font-size:.96rem}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.extra{padding:28px 38px;border-radius:var(--radius);background:var(--olive-deep)}
+.extra h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);margin-bottom:8px}
+.extra p{font-family:var(--serif);font-size:1.5rem}
+
+/* contact */
+.contact{padding-bottom:60px}
+.cta{background:var(--white);color:var(--olive-ink);border-radius:40px;padding:80px 60px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;overflow:hidden;position:relative}
+.cta .eyebrow{color:var(--olive)}
+.cta .eyebrow::before{background:var(--olive)}
+.cta em{color:var(--olive)}
+.cta p{margin:20px 0 34px;opacity:.8;max-width:46ch}
+.cta .btn{border-color:var(--olive-ink)}
+.cta .btn-solid{background:var(--olive);color:#fff;border-color:var(--olive)}
+.cta .btn-solid:hover{background:var(--olive-deep)}
+.cta .btn-ghost:hover{background:var(--olive-ink);color:#fff}
+.contact-list li{padding:20px 0;border-bottom:1px solid #dfe3d2}
+.contact-list li:first-child{border-top:1px solid #dfe3d2}
+.contact-list small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--olive-soft)}
+.contact-list a,.contact-list span{font-family:var(--serif);font-size:1.45rem;word-break:break-word}
+.contact-list a:hover{color:var(--olive)}
+
+footer{padding:34px 0 44px;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  section{padding:80px 0}
+  .links,.nav>.btn{display:none}
+  .burger{display:block}
+  .links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--olive-deep);padding:26px 24px;gap:20px;font-size:1.1rem}
+  .hero-grid,.about-grid,.exp-grid,.cta{grid-template-columns:1fr}
+  .hero-copy{padding-bottom:10px}
+  .hero-visual{max-width:440px;margin-inline:auto;width:100%}
+  .chip.a{left:0}.chip.b{right:0}
+  .cards,.edu-grid,.extras{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .exp-side{position:static}
+  .skill-row{grid-template-columns:1fr;gap:14px}
+  .cta{padding:50px 28px;border-radius:30px}
+  .about-img{max-width:440px}
+}
+@media (max-width:600px){
+  .stats .wrap{grid-template-columns:1fr}
+  .stat{border-right:0;border-bottom:1px solid #e4e7d8;padding:30px 0}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line)}
+  .step:last-child{border-bottom:0}
+  .step i{margin-bottom:16px}
+  .facts{grid-template-columns:1fr}
+  .duties li{grid-template-columns:38px 1fr}
+}
+/* ================= MOTION LAYER ================= */
+
+/* preloader */
+.loader{position:fixed;inset:0;z-index:200;background:var(--olive-deep);display:flex;flex-direction:column;justify-content:space-between;padding:34px clamp(24px,5vw,60px);transition:transform 1s cubic-bezier(.76,0,.24,1)}
+.loader.done{transform:translateY(-100%)}
+.loader .l-top{display:flex;justify-content:space-between;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+.loader .l-name{font-family:var(--serif);font-size:clamp(3.5rem,12vw,10rem);line-height:.9;overflow:hidden}
+.loader .l-name span{display:inline-block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) .15s forwards}
+.loader .l-bar{height:1px;background:var(--line);position:relative;overflow:hidden}
+.loader .l-bar i{position:absolute;inset:0;background:var(--white);transform-origin:left;transform:scaleX(0)}
+.loader .l-count{font-family:var(--serif);font-size:2rem;text-align:right;margin-top:14px}
+@keyframes rise{to{transform:none}}
+
+/* scroll progress */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;z-index:60;background:linear-gradient(90deg,var(--sage),#fff);transform-origin:left;transform:scaleX(0)}
+
+/* film grain */
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-2%,4%)}80%{transform:translate(5%,-2%)}}
+
+/* custom cursor (desktop only) */
+.cursor,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:150;border-radius:50%;display:none}
+.cursor{width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff}
+.cursor-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid rgba(255,255,255,.55);transition:width .3s,height .3s,margin .3s,background .3s,border-color .3s;mix-blend-mode:difference}
+.cursor-ring.hover{width:70px;height:70px;margin:-35px 0 0 -35px;background:rgba(255,255,255,.95);border-color:transparent}
+@media (pointer:fine){
+  body.has-cursor,body.has-cursor a,body.has-cursor button{cursor:none}
+  body.has-cursor .cursor,body.has-cursor .cursor-ring{display:block}
+}
+
+/* hero: live network canvas + aurora */
+.hero{position:relative;overflow:hidden}
+.hero>.wrap{position:relative;z-index:1}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.9}
+.aurora{position:absolute;width:60vw;height:60vw;max-width:820px;max-height:820px;right:-12vw;top:-18vw;border-radius:50%;background:radial-gradient(circle,rgba(217,224,196,.16),transparent 62%);filter:blur(30px);animation:drift 16s ease-in-out infinite alternate;z-index:0;pointer-events:none}
+@keyframes drift{to{transform:translate(-8vw,10vw) scale(1.15)}}
+
+/* headline mask reveal */
+h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+h1 .line>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+body.ready h1 .line>span{transform:none}
+body.ready h1 .line:nth-child(2)>span{transition-delay:.12s}
+body.ready h1 .line:nth-child(3)>span{transition-delay:.24s}
+
+/* portrait: rotating holo ring + scan line */
+.portrait-frame{position:relative;padding:6px;border-radius:246px 246px 6px 6px;overflow:hidden;isolation:isolate}
+.portrait-frame::before{content:"";position:absolute;inset:-50%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 55%,rgba(217,224,196,.9) 70%,#fff 75%,transparent 85%);animation:spin 6s linear infinite}
+.portrait-frame::after{content:"";position:absolute;inset:6px;z-index:-1;border-radius:240px 240px 0 0;background:var(--olive)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait::after{content:"";position:absolute;left:0;right:0;height:30%;top:-30%;background:linear-gradient(180deg,transparent,rgba(217,224,196,.14),transparent);animation:scan 5s ease-in-out infinite;pointer-events:none}
+@keyframes scan{0%{top:-30%}60%,100%{top:110%}}
+.hero-visual .coords{position:absolute;left:0;bottom:-30px;font-size:.68rem;letter-spacing:.18em;color:var(--sage);opacity:.7;font-variant-numeric:tabular-nums}
+
+/* blur-in for section titles */
+h2.split .w{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(.35em);transition:opacity .9s ease,filter .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+h2.split.in .w{opacity:1;filter:none;transform:none}
+
+/* tilt + spotlight cards */
+.card{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;position:relative;overflow:hidden;will-change:transform}
+.card:hover{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0)) translateY(-6px);box-shadow:0 30px 60px rgba(10,14,5,.35)}
+.card::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(45,59,28,.09),transparent 45%);opacity:0;transition:opacity .4s}
+.card:hover::before{opacity:1}
+.edu,.role{position:relative;overflow:hidden}
+.edu::before,.role::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(217,224,196,.12),transparent 45%);opacity:0;transition:opacity .4s}
+.edu:hover::before,.role:hover::before{opacity:1}
+
+/* experience: lines draw in */
+.duties li{position:relative;border-bottom-color:transparent!important;border-top-color:transparent!important}
+.duties li::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--line);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.duties li.in::after{transform:scaleX(1)}
+.duties li:hover p{color:var(--sage)}
+.duties li p{transition:color .3s,transform .4s}
+.duties li:hover p{transform:translateX(8px)}
+
+/* process steps glow line */
+.step{position:relative}
+.step::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,transparent,var(--sage),transparent);transform:scaleX(0);transition:transform .6s}
+.step:hover::before{transform:scaleX(1)}
+
+/* skill pills stagger */
+.skill-row .pills span{opacity:0;transform:translateY(10px)}
+.skill-row.in .pills span{animation:pop .6s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 55ms + .15s)}
+@keyframes pop{to{opacity:1;transform:none}}
+
+/* magnetic buttons + shine */
+.btn{position:relative;overflow:hidden;will-change:transform}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(110deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:140%}
+
+/* stats counters */
+.stat b{font-variant-numeric:tabular-nums}
+
+/* CTA animated border glow */
+.cta::before{content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(45,59,28,.14),transparent 65%);animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+
+/* scramble text keeps width stable */
+.eyebrow{font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+  .loader,.grain,#net{display:none}
+  h1 .line>span,h2.split .w,.skill-row .pills span{transform:none;opacity:1;filter:none}
+}
+</style>
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="l-top"><span>Portfolio · 2026</span><span>Dhaka, BD</span></div>
+  <div>
+    <div class="l-name"><span>Shihan.</span></div>
+    <div class="l-bar"><i id="lbar"></i></div>
+    <div class="l-count" id="lcount">0</div>
+  </div>
+</div>
+<div class="progress" id="progress"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor"></div><div class="cursor-ring" id="ring"></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo">Shihan<span>.</span></a>
+    <nav class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#services">What I do</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a href="#contact" class="btn btn-solid">Let's talk
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 12 4M5 4h7v7"/></svg>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <div class="avail"><i></i> Client Support Executive at MiraiLit Limited · Dhaka</div>
+      <h1><span class="line"><span>Calm support.</span></span><span class="line"><span>Clear words.</span></span><span class="line"><span><em>Happy customers.</em></span></span></h1>
+      <p class="lead">I'm Sadiqul Tamzid Shihan — a Customer Support &amp; Social Media Strategist who keeps e-commerce orders moving and customers informed, from the first message to the delivered parcel.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-solid">Get in touch
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 12 4M5 4h7v7"/></svg>
+        </a>
+        <a href="Sadiqul_Tamzid_Shihan_CV.pdf" class="btn btn-ghost" download>Download CV</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="portrait-frame">
+        <div class="portrait">
+          <img src="images/hero-portrait.png" alt="Portrait of Sadiqul Tamzid Shihan" data-ph="hero-portrait.png">
+        </div>
+      </div>
+      <div class="coords">23.7509° N · 90.4227° E — DHAKA · <span id="clock"></span></div>
+      <div class="chip a">Order issue resolved <small>Customer &amp; logistics in sync</small></div>
+      <div class="chip b">English · Bangla <small>Professional · Native</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stat reveal"><b data-count="5" data-dec="0">5</b><span>teams I coordinate with daily — logistics, customer service, finance, marketing and suppliers</span></div>
+    <div class="stat reveal"><b data-count="2" data-dec="0">2</b><span>working languages — professional English and native Bangla, for every customer conversation</span></div>
+    <div class="stat reveal"><b data-count="2025" data-dec="0" data-from="1990">2025</b><span>joined MiraiLit Limited as Client Support Executive, full-time</span></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track">
+    <span>Customer Support</span><span>Order Processing</span><span>Social Media Campaigns</span><span>Vendor Onboarding</span><span>Returns &amp; Refunds</span><span>Inventory</span><span>Product Listings</span><span>Process Improvement</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-img reveal">
+      <img src="images/about.jpg" alt="Shihan at work" data-ph="about.jpg">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">About me</div>
+      <h2>An English graduate who speaks <em>customer</em> and <em>operations</em>.</h2>
+      <p>I work hands-on in e-commerce operations — order processing, fulfillment, inventory and vendor coordination — and I sit where the customer's question meets the team that can answer it.</p>
+      <p>I'm detail-oriented and process-driven. My focus is simple: parcels arrive on time, customers know what's happening, and every week the process runs a little smoother than the last.</p>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Khilgaon, Dhaka, Bangladesh</dd></div>
+        <div><dt>Current role</dt><dd>Client Support Executive, MiraiLit Limited</dd></div>
+        <div><dt>Languages</dt><dd>English (Professional) · Bangla (Native)</dd></div>
+        <div><dt>Interests</dt><dd>Community development · Traveling · Music</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <div class="eyebrow">What I do</div>
+        <h2>Three things,<br>done <em>carefully</em>.</h2>
+      </div>
+      <p class="lead">Support, operations and marketing only work when they talk to each other. I'm the person in the middle making sure they do.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 11h6M9 14h4"/></svg></div>
+        <span class="num">01</span>
+        <h3>Customer Support</h3>
+        <p>Resolving order-related issues and customer concerns by coordinating directly with the service team — quickly, politely and with a clear answer.</p>
+        <ul><li>Issue resolution</li><li>Order queries</li><li>Returns</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 8h16v12H4z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/><path d="M9 13h6"/></svg></div>
+        <span class="num">02</span>
+        <h3>E-Commerce Operations</h3>
+        <p>Daily order processing, fulfillment, shipping and returns. Stock monitoring, supplier restocking, and product listings kept accurate on price and availability.</p>
+        <ul><li>Fulfillment</li><li>Inventory</li><li>Listings</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 10v4l10 5V5L4 10Z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg></div>
+        <span class="num">03</span>
+        <h3>Social &amp; Campaign Support</h3>
+        <p>Supporting marketing campaigns and promotions by lining up the operational side — stock, pricing and delivery — so what's promised online is what arrives.</p>
+        <ul><li>Campaigns</li><li>Promotions</li><li>Coordination</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp" id="experience">
+  <div class="wrap exp-grid">
+    <div class="exp-side reveal">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I work <em>now</em>.</h2>
+      <div class="role">
+        <b>Client Support Executive</b>
+        <span>MiraiLit Limited — Dhaka, Bangladesh</span>
+        <span>Full-time · On-site</span>
+        <span class="tag">July 2025 — Present</span>
+      </div>
+    </div>
+    <ul class="duties">
+      <li class="reveal"><i>01</i><p>Manage daily order processing, fulfillment, shipping and returns to ensure timely delivery.</p></li>
+      <li class="reveal"><i>02</i><p>Coordinate with customer service to resolve order-related issues and customer concerns.</p></li>
+      <li class="reveal"><i>03</i><p>Coordinate with logistics teams to track inventory and dispatches.</p></li>
+      <li class="reveal"><i>04</i><p>Monitor stock levels and work with suppliers on procurement and restocking.</p></li>
+      <li class="reveal"><i>05</i><p>Maintain product listings, including pricing, descriptions and availability.</p></li>
+      <li class="reveal"><i>06</i><p>Analyze operational data — orders, returns, delivery times — to identify process improvements.</p></li>
+      <li class="reveal"><i>07</i><p>Assist with vendor and seller onboarding and coordinate requirements for smooth integration.</p></li>
+      <li class="reveal"><i>08</i><p>Reconcile invoices, COD payments and inventory reports with the finance team.</p></li>
+      <li class="reveal"><i>09</i><p>Support marketing campaigns and promotions by coordinating operational requirements.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <div class="eyebrow">How I work</div>
+        <h2>From the first message<br>to the <em>delivered</em> parcel.</h2>
+      </div>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><i>1</i><h3>Listen</h3><p>Understand the customer's concern or the order's status before doing anything else.</p></div>
+      <div class="step"><i>2</i><h3>Coordinate</h3><p>Bring in logistics, suppliers or finance — whoever holds the answer — and keep them aligned.</p></div>
+      <div class="step"><i>3</i><h3>Resolve</h3><p>Dispatch, restock, reconcile or refund. Close the loop and confirm with the customer.</p></div>
+      <div class="step"><i>4</i><h3>Improve</h3><p>Look at the data on orders, returns and delivery times, and fix what caused the issue.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <div class="eyebrow">Skills</div>
+        <h2>The <em>toolkit</em>.</h2>
+      </div>
+    </div>
+    <div class="skill-rows">
+      <div class="skill-row reveal"><h3>Operations</h3><div class="pills"><span>Order Processing</span><span>Fulfillment</span><span>Shipping &amp; Returns</span><span>Inventory Management</span><span>Procurement &amp; Restocking</span><span>Dispatch Tracking</span></div></div>
+      <div class="skill-row reveal"><h3>E-Commerce</h3><div class="pills"><span>Product Listing Management</span><span>Pricing &amp; Availability Updates</span><span>Vendor &amp; Seller Onboarding</span><span>Marketing Campaign Support</span></div></div>
+      <div class="skill-row reveal"><h3>Coordination</h3><div class="pills"><span>Customer Service Coordination</span><span>Logistics Coordination</span><span>Supplier Communication</span><span>Cross-functional Teamwork</span></div></div>
+      <div class="skill-row reveal"><h3>Data &amp; Finance</h3><div class="pills"><span>Operational Data Analysis</span><span>Invoice Reconciliation</span><span>COD Payment Reconciliation</span><span>Inventory Reporting</span><span>Google Sheets</span></div></div>
+      <div class="skill-row reveal"><h3>Soft Skills</h3><div class="pills"><span>Communication</span><span>Time Management</span><span>Problem Solving</span><span>Attention to Detail</span><span>Adaptability</span><span>Process Improvement</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <div class="head reveal">
+      <div>
+        <div class="eyebrow">Education</div>
+        <h2>Academic <em>background</em>.</h2>
+      </div>
+    </div>
+    <div class="edu-grid">
+      <div class="edu reveal">
+        <span class="yr">Ongoing</span>
+        <h3>Master of Business Administration (MBA)</h3>
+        <p>Human Resource Management (HRM)<br>Shanto-Mariam University of Creative Technology, Uttara, Dhaka</p>
+      </div>
+      <div class="edu reveal">
+        <span class="yr">Completed 2025</span>
+        <h3>Bachelor of Arts (BA)</h3>
+        <p>English Language &amp; Literature<br>Shanto-Mariam University of Creative Technology, Uttara, Dhaka</p>
+      </div>
+    </div>
+    <div class="extras">
+      <div class="extra reveal"><h4>Languages</h4><p>English (Professional) · Bangla (Native)</p></div>
+      <div class="extra reveal"><h4>Interests</h4><p>Community Development · Traveling · Music</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Let's make your customers' day a little <em>easier</em>.</h2>
+        <p>Open to conversations about customer support, e-commerce operations and social media roles.</p>
+        <div class="cta-row">
+          <a href="mailto:sadiqulshihan@gmail.com" class="btn btn-solid">Email me
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 12 4M5 4h7v7"/></svg>
+          </a>
+          <a href="Sadiqul_Tamzid_Shihan_CV.pdf" class="btn btn-ghost" download>Download CV</a>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><small>Email</small><a href="mailto:sadiqulshihan@gmail.com">sadiqulshihan@gmail.com</a></li>
+        <li><small>Phone</small><a href="tel:+8801688868015">+880 1688 868015</a></li>
+        <li><small>Location</small><span>Khilgaon, Dhaka, Bangladesh</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Md. Sadiqul Tamzid Shihan</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// sticky header tint
+const header = document.querySelector('header');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 20), {passive:true});
+
+// mobile menu
+const links = document.getElementById('links');
+document.getElementById('burger').addEventListener('click', () => links.classList.toggle('open'));
+links.addEventListener('click', () => links.classList.remove('open'));
+
+// duplicate marquee items for a seamless loop
+const track = document.getElementById('track');
+track.innerHTML += track.innerHTML;
+
+// placeholder shown until the real image file is added to /images
+document.querySelectorAll('img[data-ph]').forEach(img => {
+  const swap = () => {
+    const d = document.createElement('div');
+    d.className = 'ph';
+    d.innerHTML = '<b>ST</b><span>Add your image here</span><code>images/' + img.dataset.ph + '</code>';
+    img.replaceWith(d);
+  };
+  if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+});
+
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(pointer: fine)').matches;
+
+// ---------- preloader ----------
+const loader = document.getElementById('loader');
+(function(){
+  const bar = document.getElementById('lbar'), cnt = document.getElementById('lcount');
+  const dur = reduce ? 0 : 1400, t0 = performance.now();
+  const finish = () => { loader.classList.add('done'); document.body.classList.add('ready'); setTimeout(() => loader.remove(), 1100); };
+  if (!dur) { loader.remove(); document.body.classList.add('ready'); return; }
+  (function tick(now){
+    const p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+    bar.style.transform = 'scaleX(' + e + ')';
+    cnt.textContent = Math.round(e * 100);
+    p < 1 ? requestAnimationFrame(tick) : setTimeout(finish, 180);
+  })(t0);
+})();
+
+// ---------- Dhaka clock ----------
+const clock = document.getElementById('clock');
+const setClock = () => clock.textContent = new Date().toLocaleTimeString('en-GB', {timeZone:'Asia/Dhaka', hour:'2-digit', minute:'2-digit', second:'2-digit'});
+setClock(); setInterval(setClock, 1000);
+
+// ---------- scroll progress ----------
+const prog = document.getElementById('progress');
+addEventListener('scroll', () => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  prog.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
+}, {passive:true});
+
+// ---------- custom cursor ----------
+if (fine && !reduce) {
+  document.body.classList.add('has-cursor');
+  const dot = document.getElementById('cursor'), ring = document.getElementById('ring');
+  let mx = innerWidth / 2, my = innerHeight / 2, rx = mx, ry = my;
+  addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.transform = `translate(${mx}px,${my}px)`; });
+  (function loop(){ rx += (mx - rx) * .16; ry += (my - ry) * .16; ring.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); })();
+  document.querySelectorAll('a,button,.card,.pills span').forEach(el => {
+    el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+    el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+  });
+}
+
+// ---------- hero network canvas (customers ↔ teams, gently connected) ----------
+(function(){
+  const c = document.getElementById('net'); if (!c || reduce) return;
+  const ctx = c.getContext('2d'); let w, h, pts = [], mouse = {x:-999, y:-999};
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  function size(){
+    w = c.offsetWidth; h = c.offsetHeight; c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n = Math.round(Math.min(70, w * h / 16000));
+    pts = Array.from({length:n}, () => ({x:Math.random()*w, y:Math.random()*h, vx:(Math.random()-.5)*.25, vy:(Math.random()-.5)*.25, r:Math.random()*1.4+.6}));
+  }
+  size(); addEventListener('resize', size);
+  c.parentElement.addEventListener('mousemove', e => { const b = c.getBoundingClientRect(); mouse.x = e.clientX - b.left; mouse.y = e.clientY - b.top; });
+  c.parentElement.addEventListener('mouseleave', () => mouse.x = mouse.y = -999);
+  let visible = true;
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(c);
+  (function draw(){
+    requestAnimationFrame(draw); if (!visible) return;
+    ctx.clearRect(0,0,w,h);
+    for (const p of pts){
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
+      const dx = p.x - mouse.x, dy = p.y - mouse.y, d = Math.hypot(dx, dy);
+      if (d < 120){ p.x += dx / d * .8; p.y += dy / d * .8; }
+    }
+    for (let i = 0; i < pts.length; i++){
+      const a = pts[i];
+      for (let j = i + 1; j < pts.length; j++){
+        const b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < 130){ ctx.strokeStyle = `rgba(217,224,196,${(1 - d/130) * .18})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); }
+      }
+      const md = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+      if (md < 180){ ctx.strokeStyle = `rgba(255,255,255,${(1 - md/180) * .35})`; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(mouse.x,mouse.y); ctx.stroke(); }
+      ctx.fillStyle = 'rgba(217,224,196,.55)'; ctx.beginPath(); ctx.arc(a.x,a.y,a.r,0,Math.PI*2); ctx.fill();
+    }
+  })();
+})();
+
+// ---------- split section titles into words (blur-in) ----------
+document.querySelectorAll('h2').forEach(h => {
+  h.classList.add('split');
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) frag.appendChild(document.createTextNode(part));
+          else { const s = document.createElement('span'); s.className = 'w'; s.textContent = part; frag.appendChild(s); }
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && n.tagName !== 'BR') walk(n);
+    });
+  };
+  walk(h);
+  h.querySelectorAll('.w').forEach((w, i) => w.style.transitionDelay = i * 60 + 'ms');
+});
+
+// ---------- text scramble for eyebrows ----------
+const glyphs = '!<>-_\\/[]{}=+*^?#01';
+function scramble(el){
+  const final = el.textContent; let f = 0; const total = 22;
+  (function step(){
+    el.textContent = final.split('').map((ch, i) => {
+      if (ch === ' ') return ' ';
+      return i < (f / total) * final.length ? ch : glyphs[Math.floor(Math.random() * glyphs.length)];
+    }).join('');
+    if (++f <= total) requestAnimationFrame(step); else el.textContent = final;
+  })();
+}
+
+// ---------- count up ----------
+function countUp(el){
+  const to = parseFloat(el.dataset.count), dec = +el.dataset.dec, from = parseFloat(el.dataset.from || 0), t0 = performance.now(), d = 1600;
+  (function f(now){
+    const p = Math.min((now - t0) / d, 1), e = 1 - Math.pow(1 - p, 4);
+    el.textContent = (from + (to - from) * e).toFixed(dec);
+    if (p < 1) requestAnimationFrame(f);
+  })(t0);
+}
+
+// ---------- skill pill stagger index ----------
+document.querySelectorAll('.pills').forEach(p => [...p.children].forEach((s, i) => s.style.setProperty('--i', i)));
+
+// ---------- reveal on scroll ----------
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const t = e.target; t.classList.add('in'); io.unobserve(t);
+  if (reduce) return;
+  t.querySelectorAll('.eyebrow').forEach(scramble);
+  if (t.matches('.eyebrow')) scramble(t);
+  t.querySelectorAll('[data-count]').forEach(countUp);
+}), {threshold:.12});
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  el.style.transitionDelay = (i % 3) * 90 + 'ms';
+  io.observe(el);
+});
+document.querySelectorAll('h2.split').forEach(h => io.observe(h));
+
+// ---------- tilt + spotlight ----------
+if (fine && !reduce) {
+  document.querySelectorAll('.card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const b = card.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+      card.style.setProperty('--ry', (x - .5) * 10 + 'deg');
+      card.style.setProperty('--rx', (.5 - y) * 10 + 'deg');
+      card.style.setProperty('--mx', x * 100 + '%');
+      card.style.setProperty('--my', y * 100 + '%');
+    });
+    card.addEventListener('mouseleave', () => { card.style.setProperty('--rx', 0); card.style.setProperty('--ry', 0); });
+  });
+  document.querySelectorAll('.edu,.role').forEach(el => el.addEventListener('mousemove', e => {
+    const b = el.getBoundingClientRect();
+    el.style.setProperty('--mx', (e.clientX - b.left) + 'px');
+    el.style.setProperty('--my', (e.clientY - b.top) + 'px');
+  }));
+
+  // magnetic buttons
+  document.querySelectorAll('.btn').forEach(btn => {
+    btn.addEventListener('mousemove', e => {
+      const b = btn.getBoundingClientRect();
+      btn.style.transform = `translate(${(e.clientX - b.left - b.width / 2) * .25}px,${(e.clientY - b.top - b.height / 2) * .35}px)`;
+    });
+    btn.addEventListener('mouseleave', () => btn.style.transform = '');
+  });
+
+  // subtle parallax on the portrait
+  const pv = document.querySelector('.portrait-frame');
+  addEventListener('mousemove', e => {
+    const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+    pv.style.transform = `translate(${x * -14}px,${y * -10}px)`;
+  });
+}
+
+// ---------- marquee reacts to scroll speed ----------
+(function(){
+  if (reduce) return;
+  const tr = document.getElementById('track'); let last = scrollY, pos = 0, boost = 0;
+  tr.style.animation = 'none';
+  (function m(){
+    const v = scrollY - last; last = scrollY;
+    boost += (Math.abs(v) * .25 - boost) * .1;
+    pos -= .5 + boost;
+    const half = tr.scrollWidth / 2;
+    if (-pos >= half) pos += half;
+    tr.style.transform = `translateX(${pos}px)`;
+    requestAnimationFrame(m);
+  })();
+})();
+</script>
+</body>
+</html>
