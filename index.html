@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sadiqul Tamzid Shihan — Customer Support & Social Media Strategist</title>
-<meta name="description" content="Portfolio of Md. Sadiqul Tamzid Shihan — customer support, e-commerce operations and social media campaign support, based in Dhaka, Bangladesh.">
+<title>Sadiqul Tamzid Shihan &#x2014; Customer Support & Social Media Strategist</title>
+<meta name="description" content="Portfolio of Md. Sadiqul Tamzid Shihan &#x2014; customer support, e-commerce operations and social media campaign support, based in Dhaka, Bangladesh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --olive:#2d3b1c;        /* page background: Dark Olive Green */
@@ -98,7 +98,7 @@ header.scrolled{background:rgba(35,46,21,.92);backdrop-filter:blur(10px);box-sha
 .marquee{overflow:hidden;border-bottom:1px solid var(--line);padding:26px 0;background:var(--olive-deep)}
 .track{display:flex;gap:54px;width:max-content;animation:scroll 38s linear infinite}
 .track span{font-family:var(--serif);font-size:1.9rem;white-space:nowrap;display:flex;align-items:center;gap:54px}
-.track span::after{content:"✳";font-size:1rem;color:var(--sage)}
+.track span::after{content:"\2733";font-size:1rem;color:var(--sage)}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
 /* about */
@@ -317,11 +317,97 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
 /* scramble text keeps width stable */
 .eyebrow{font-variant-numeric:tabular-nums}
 
+/* ================= TYPE & STYLE SYSTEM (Anton / Space Grotesk / Inter) ================= */
+:root{
+  --serif:"Anton",Impact,"Arial Narrow",sans-serif;   /* display */
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --grotesk:"Space Grotesk","Inter",system-ui,sans-serif;
+}
+::selection{background:var(--white);color:var(--olive-ink)}
+h1,h2,h3{text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+h1{font-size:clamp(3rem,7.2vw,6.8rem);line-height:.9}
+h2{font-size:clamp(2.6rem,5.8vw,5.2rem)}
+h3{font-size:1.65rem;line-height:1}
+h1 em,h2 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--sage);transition:color .4s,-webkit-text-stroke-color .4s}
+h1 em:hover,h2 em:hover{color:var(--sage)}
+.skills h2 em,.cta h2 em{-webkit-text-stroke-color:var(--olive)}
+.skills h2 em:hover,.cta h2 em:hover{color:var(--olive)}
+
+.eyebrow{font:600 .8rem var(--grotesk);letter-spacing:.14em;gap:12px}
+.eyebrow::before{width:34px;height:2px;border-radius:0;background:var(--sage)}
+.skills .eyebrow::before,.cta .eyebrow::before{background:var(--olive)}
+
+.btn{font:600 .95rem var(--grotesk);letter-spacing:.01em}
+.chip,.avail,.role .tag,.edu .yr,.card li,.pills span,.facts dt,.extra h4,.contact-list small,footer,.loader .l-top,.hero-visual .coords,.card .num{font-family:var(--grotesk)}
+.card .num{font-weight:600;letter-spacing:.1em}
+.lead,.about p{font-size:1.08rem}
+.logo{font-size:1.9rem;letter-spacing:.02em;text-transform:uppercase}
+.logo span{font-style:normal}
+.stat b{font-size:clamp(3rem,6vw,5rem)}
+.duties i,.step i{font-style:normal}
+.duties i{font-family:var(--grotesk);font-weight:600;font-size:.95rem;letter-spacing:.1em}
+.duties p{font-size:1.04rem}
+.contact-list a,.contact-list span{font:500 1.3rem var(--grotesk)}
+.extra p{font:500 1.25rem var(--grotesk)}
+.edu h3{font-size:2rem}
+.skill-row h3{font-size:1.9rem}
+.ph b{font-size:4rem}
+
+/* pill navigation (desktop) */
+@media (min-width:961px){
+  .links{gap:4px;padding:6px;border-radius:999px;background:rgba(29,38,17,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line)}
+  .links a{padding:9px 18px;border-radius:999px;opacity:1;color:var(--muted);font:500 .9rem var(--grotesk);transition:background .25s,color .25s}
+  .links a:hover,.links a.active{background:var(--white);color:var(--olive-ink)}
+  .links a::after{display:none}
+}
+.links.open a{font-family:var(--grotesk)}
+
+/* page-wide grid + mouse spotlight */
+.gridbg{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(217,224,196,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(217,224,196,.12) 1px,transparent 1px);background-size:90px 90px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%)}
+#spot{position:fixed;top:0;left:0;width:700px;height:700px;margin:-350px 0 0 -350px;border-radius:50%;background:radial-gradient(circle,rgba(217,224,196,.10),transparent 62%);pointer-events:none;z-index:1;display:none}
+@media (pointer:fine){#spot{display:block}}
+main>section,main>.marquee,footer{position:relative;z-index:2}
+
+/* vertical scroll percentage */
+#pct{position:fixed;right:18px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:right center;font:600 .72rem var(--grotesk);letter-spacing:.2em;color:var(--muted);z-index:80;mix-blend-mode:difference}
+@media (max-width:800px){#pct{display:none}}
+
+/* typing role line */
+.typer{font:500 clamp(1.15rem,2vw,1.6rem) var(--grotesk);color:var(--muted);margin-top:22px}
+.typer span{color:var(--white)}
+.typer i{display:inline-block;width:3px;height:1em;background:var(--sage);vertical-align:-3px;margin-left:4px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.hero .lead{margin:18px 0 36px}
+
+/* rotating circular badge */
+.badge{position:absolute;right:-26px;top:-18px;z-index:3;width:clamp(96px,9vw,128px);aspect-ratio:1;animation:spin 16s linear infinite;pointer-events:none}
+.badge svg{width:100%;height:100%;overflow:visible}
+.badge text{font:600 11px var(--grotesk);letter-spacing:.22em;fill:var(--sage);text-transform:uppercase}
+.badge .core{position:absolute;inset:34%;border-radius:50%;background:var(--white);display:grid;place-items:center;animation:spin 16s linear infinite reverse}
+.badge .core svg{width:45%;height:45%;stroke:var(--olive-ink);fill:none;stroke-width:2}
+@media (max-width:960px){.badge{right:4px}}
+
+/* tilted marquee band */
+.marquee{background:var(--white);color:var(--olive-ink);transform:rotate(-1.5deg) scale(1.03);margin:44px 0;border:0;padding:18px 0}
+.track span{font:400 clamp(1.9rem,4.2vw,3.6rem) var(--serif);text-transform:uppercase;gap:40px}
+.track{gap:40px}
+.track span::after{color:var(--olive);font-size:1.4rem}
+
+/* preloader: clip-path wipe */
+.loader{transition:clip-path 1s cubic-bezier(.77,0,.18,1);clip-path:inset(0 0 0 0)}
+.loader.done{transform:none;clip-path:inset(0 0 100% 0)}
+.loader .l-name{text-transform:uppercase;font-size:clamp(4.5rem,17vw,15rem);line-height:.85;text-align:right}
+.loader .l-count{font:600 1rem var(--grotesk);letter-spacing:.2em}
+
+/* richer reveal easing */
+.reveal{transform:translateY(60px);transition:opacity .8s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+h1 .line>span{transition-timing-function:cubic-bezier(.16,1,.3,1)}
+
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
-  .loader,.grain,#net{display:none}
+  .loader,.grain,#net,#spot{display:none}
   h1 .line>span,h2.split .w,.skill-row .pills span{transform:none;opacity:1;filter:none}
 }
 </style>
@@ -329,7 +415,7 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
 <body>
 
 <div class="loader" id="loader" aria-hidden="true">
-  <div class="l-top"><span>Portfolio · 2026</span><span>Dhaka, BD</span></div>
+  <div class="l-top"><span>Portfolio &#xB7; 2026</span><span>Dhaka, BD</span></div>
   <div>
     <div class="l-name"><span>Shihan.</span></div>
     <div class="l-bar"><i id="lbar"></i></div>
@@ -337,6 +423,9 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
   </div>
 </div>
 <div class="progress" id="progress"></div>
+<div class="gridbg" aria-hidden="true"></div>
+<div id="spot" aria-hidden="true"></div>
+<div id="pct" aria-hidden="true">SCROLL 000%</div>
 <div class="grain" aria-hidden="true"></div>
 <div class="cursor" id="cursor"></div><div class="cursor-ring" id="ring"></div>
 
@@ -364,9 +453,10 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
   <div class="aurora" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
-      <div class="avail"><i></i> Client Support Executive at MiraiLit Limited · Dhaka</div>
+      <div class="avail"><i></i> Client Support Executive at MiraiLit Limited &#xB7; Dhaka</div>
       <h1><span class="line"><span>Calm support.</span></span><span class="line"><span>Clear words.</span></span><span class="line"><span><em>Happy customers.</em></span></span></h1>
-      <p class="lead">I'm Sadiqul Tamzid Shihan — a Customer Support &amp; Social Media Strategist who keeps e-commerce orders moving and customers informed, from the first message to the delivered parcel.</p>
+      <p class="typer" aria-label="Customer support, social media strategy and e-commerce operations">I do <span id="typed">customer support.</span><i></i></p>
+      <p class="lead">I'm Sadiqul Tamzid Shihan &#x2014; a Customer Support &amp; Social Media Strategist who keeps e-commerce orders moving and customers informed, from the first message to the delivered parcel.</p>
       <div class="cta-row">
         <a href="#contact" class="btn btn-solid">Get in touch
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 12 4M5 4h7v7"/></svg>
@@ -375,14 +465,19 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
       </div>
     </div>
     <div class="hero-visual reveal">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+          <text><textPath href="#circ">Customer support &#x2022; Social media &#x2022; Dhaka &#x2022;</textPath></text></svg>
+        <div class="core"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
+      </div>
       <div class="portrait-frame">
         <div class="portrait">
           <img src="images/hero-portrait.png" alt="Portrait of Sadiqul Tamzid Shihan" data-ph="hero-portrait.png">
         </div>
       </div>
-      <div class="coords">23.7509° N · 90.4227° E — DHAKA · <span id="clock"></span></div>
+      <div class="coords">23.7509&#xB0; N &#xB7; 90.4227&#xB0; E &#x2014; DHAKA &#xB7; <span id="clock"></span></div>
       <div class="chip a">Order issue resolved <small>Customer &amp; logistics in sync</small></div>
-      <div class="chip b">English · Bangla <small>Professional · Native</small></div>
+      <div class="chip b">English &#xB7; Bangla <small>Professional &#xB7; Native</small></div>
     </div>
   </div>
 </section>
@@ -390,8 +485,8 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
 <!-- STATS -->
 <section class="stats">
   <div class="wrap">
-    <div class="stat reveal"><b data-count="5" data-dec="0">5</b><span>teams I coordinate with daily — logistics, customer service, finance, marketing and suppliers</span></div>
-    <div class="stat reveal"><b data-count="2" data-dec="0">2</b><span>working languages — professional English and native Bangla, for every customer conversation</span></div>
+    <div class="stat reveal"><b data-count="5" data-dec="0">5</b><span>teams I coordinate with daily &#x2014; logistics, customer service, finance, marketing and suppliers</span></div>
+    <div class="stat reveal"><b data-count="2" data-dec="0">2</b><span>working languages &#x2014; professional English and native Bangla, for every customer conversation</span></div>
     <div class="stat reveal"><b data-count="2025" data-dec="0" data-from="1990">2025</b><span>joined MiraiLit Limited as Client Support Executive, full-time</span></div>
   </div>
 </section>
@@ -411,13 +506,13 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
     <div class="reveal">
       <div class="eyebrow">About me</div>
       <h2>An English graduate who speaks <em>customer</em> and <em>operations</em>.</h2>
-      <p>I work hands-on in e-commerce operations — order processing, fulfillment, inventory and vendor coordination — and I sit where the customer's question meets the team that can answer it.</p>
+      <p>I work hands-on in e-commerce operations &#x2014; order processing, fulfillment, inventory and vendor coordination &#x2014; and I sit where the customer's question meets the team that can answer it.</p>
       <p>I'm detail-oriented and process-driven. My focus is simple: parcels arrive on time, customers know what's happening, and every week the process runs a little smoother than the last.</p>
       <dl class="facts">
         <div><dt>Based in</dt><dd>Khilgaon, Dhaka, Bangladesh</dd></div>
         <div><dt>Current role</dt><dd>Client Support Executive, MiraiLit Limited</dd></div>
-        <div><dt>Languages</dt><dd>English (Professional) · Bangla (Native)</dd></div>
-        <div><dt>Interests</dt><dd>Community development · Traveling · Music</dd></div>
+        <div><dt>Languages</dt><dd>English (Professional) &#xB7; Bangla (Native)</dd></div>
+        <div><dt>Interests</dt><dd>Community development &#xB7; Traveling &#xB7; Music</dd></div>
       </dl>
     </div>
   </div>
@@ -438,7 +533,7 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
         <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 11h6M9 14h4"/></svg></div>
         <span class="num">01</span>
         <h3>Customer Support</h3>
-        <p>Resolving order-related issues and customer concerns by coordinating directly with the service team — quickly, politely and with a clear answer.</p>
+        <p>Resolving order-related issues and customer concerns by coordinating directly with the service team &#x2014; quickly, politely and with a clear answer.</p>
         <ul><li>Issue resolution</li><li>Order queries</li><li>Returns</li></ul>
       </article>
       <article class="card reveal">
@@ -452,7 +547,7 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
         <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 10v4l10 5V5L4 10Z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg></div>
         <span class="num">03</span>
         <h3>Social &amp; Campaign Support</h3>
-        <p>Supporting marketing campaigns and promotions by lining up the operational side — stock, pricing and delivery — so what's promised online is what arrives.</p>
+        <p>Supporting marketing campaigns and promotions by lining up the operational side &#x2014; stock, pricing and delivery &#x2014; so what's promised online is what arrives.</p>
         <ul><li>Campaigns</li><li>Promotions</li><li>Coordination</li></ul>
       </article>
     </div>
@@ -467,9 +562,9 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
       <h2>Where I work <em>now</em>.</h2>
       <div class="role">
         <b>Client Support Executive</b>
-        <span>MiraiLit Limited — Dhaka, Bangladesh</span>
-        <span>Full-time · On-site</span>
-        <span class="tag">July 2025 — Present</span>
+        <span>MiraiLit Limited &#x2014; Dhaka, Bangladesh</span>
+        <span>Full-time &#xB7; On-site</span>
+        <span class="tag">July 2025 &#x2014; Present</span>
       </div>
     </div>
     <ul class="duties">
@@ -478,7 +573,7 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
       <li class="reveal"><i>03</i><p>Coordinate with logistics teams to track inventory and dispatches.</p></li>
       <li class="reveal"><i>04</i><p>Monitor stock levels and work with suppliers on procurement and restocking.</p></li>
       <li class="reveal"><i>05</i><p>Maintain product listings, including pricing, descriptions and availability.</p></li>
-      <li class="reveal"><i>06</i><p>Analyze operational data — orders, returns, delivery times — to identify process improvements.</p></li>
+      <li class="reveal"><i>06</i><p>Analyze operational data &#x2014; orders, returns, delivery times &#x2014; to identify process improvements.</p></li>
       <li class="reveal"><i>07</i><p>Assist with vendor and seller onboarding and coordinate requirements for smooth integration.</p></li>
       <li class="reveal"><i>08</i><p>Reconcile invoices, COD payments and inventory reports with the finance team.</p></li>
       <li class="reveal"><i>09</i><p>Support marketing campaigns and promotions by coordinating operational requirements.</p></li>
@@ -497,7 +592,7 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
     </div>
     <div class="steps reveal">
       <div class="step"><i>1</i><h3>Listen</h3><p>Understand the customer's concern or the order's status before doing anything else.</p></div>
-      <div class="step"><i>2</i><h3>Coordinate</h3><p>Bring in logistics, suppliers or finance — whoever holds the answer — and keep them aligned.</p></div>
+      <div class="step"><i>2</i><h3>Coordinate</h3><p>Bring in logistics, suppliers or finance &#x2014; whoever holds the answer &#x2014; and keep them aligned.</p></div>
       <div class="step"><i>3</i><h3>Resolve</h3><p>Dispatch, restock, reconcile or refund. Close the loop and confirm with the customer.</p></div>
       <div class="step"><i>4</i><h3>Improve</h3><p>Look at the data on orders, returns and delivery times, and fix what caused the issue.</p></div>
     </div>
@@ -545,8 +640,8 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
       </div>
     </div>
     <div class="extras">
-      <div class="extra reveal"><h4>Languages</h4><p>English (Professional) · Bangla (Native)</p></div>
-      <div class="extra reveal"><h4>Interests</h4><p>Community Development · Traveling · Music</p></div>
+      <div class="extra reveal"><h4>Languages</h4><p>English (Professional) &#xB7; Bangla (Native)</p></div>
+      <div class="extra reveal"><h4>Interests</h4><p>Community Development &#xB7; Traveling &#xB7; Music</p></div>
     </div>
   </div>
 </section>
@@ -578,8 +673,8 @@ h2.split.in .w{opacity:1;filter:none;transform:none}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr"></span> Md. Sadiqul Tamzid Shihan</span>
-    <a href="#top">Back to top ↑</a>
+    <span>&#xA9; <span id="yr"></span> Md. Sadiqul Tamzid Shihan</span>
+    <a href="#top">Back to top &#x2191;</a>
   </div>
 </footer>
 
@@ -633,12 +728,38 @@ const clock = document.getElementById('clock');
 const setClock = () => clock.textContent = new Date().toLocaleTimeString('en-GB', {timeZone:'Asia/Dhaka', hour:'2-digit', minute:'2-digit', second:'2-digit'});
 setClock(); setInterval(setClock, 1000);
 
-// ---------- scroll progress ----------
-const prog = document.getElementById('progress');
-addEventListener('scroll', () => {
-  const h = document.documentElement.scrollHeight - innerHeight;
-  prog.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')';
-}, {passive:true});
+// ---------- scroll progress + vertical % + active nav ----------
+const prog = document.getElementById('progress'), pct = document.getElementById('pct');
+const navLinks = [...document.querySelectorAll('.links a')];
+const onScroll = () => {
+  const h = document.documentElement.scrollHeight - innerHeight, p = h > 0 ? scrollY / h : 0;
+  prog.style.transform = 'scaleX(' + p + ')';
+  pct.textContent = 'SCROLL ' + String(Math.round(p * 100)).padStart(3, '0') + '%';
+  let cur = null;
+  navLinks.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s && s.getBoundingClientRect().top < innerHeight * .4) cur = a; });
+  navLinks.forEach(a => a.classList.toggle('active', a === cur));
+};
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+// ---------- mouse spotlight ----------
+const spot = document.getElementById('spot');
+if (fine && !reduce) addEventListener('mousemove', e => spot.style.transform = `translate(${e.clientX}px,${e.clientY}px)`);
+
+// ---------- typing role line ----------
+(function(){
+  const el = document.getElementById('typed'); if (reduce) return;
+  const words = ['customer support.', 'social media strategy.', 'e-commerce operations.', 'happy customers.'];
+  let w = 0, i = words[0].length, del = true;
+  setTimeout(function type(){
+    const word = words[w];
+    i += del ? -1 : 1;
+    el.textContent = word.slice(0, i);
+    let wait = del ? 35 : 70;
+    if (!del && i === word.length) { del = true; wait = 1800; }
+    else if (del && i === 0) { del = false; w = (w + 1) % words.length; wait = 300; }
+    setTimeout(type, wait);
+  }, 3200);
+})();
 
 // ---------- custom cursor ----------
 if (fine && !reduce) {
@@ -653,7 +774,7 @@ if (fine && !reduce) {
   });
 }
 
-// ---------- hero network canvas (customers ↔ teams, gently connected) ----------
+// ---------- hero network canvas (customers <-> teams, gently connected) ----------
 (function(){
   const c = document.getElementById('net'); if (!c || reduce) return;
   const ctx = c.getContext('2d'); let w, h, pts = [], mouse = {x:-999, y:-999};
