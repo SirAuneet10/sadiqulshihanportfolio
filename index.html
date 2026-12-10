@@ -403,11 +403,35 @@ main>section,main>.marquee,footer{position:relative;z-index:2}
 .reveal{transform:translateY(60px);transition:opacity .8s ease,transform .9s cubic-bezier(.16,1,.3,1)}
 h1 .line>span{transition-timing-function:cubic-bezier(.16,1,.3,1)}
 
+/* ================= HERO ART: paint splash + scribbles ================= */
+.art{position:relative;aspect-ratio:4/5;width:100%}
+.art .splash{position:absolute;left:-8%;top:-4%;width:116%;height:106%;overflow:visible}
+.art .layer{transition:translate .6s cubic-bezier(.2,.8,.2,1)}
+.blob{fill:#eef0e3}
+.outline{fill:none;stroke:#fff;stroke-width:2.2;stroke-dasharray:7 9;opacity:.75}
+.drop{fill:var(--sage);transform-box:fill-box;transform-origin:center;animation:drip 5s cubic-bezier(.3,1.5,.5,1) var(--d) infinite}
+@keyframes drip{0%{transform:scale(0)}12%,82%{transform:scale(1)}100%{transform:scale(0)}}
+.scrib{fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;animation:draw 6s ease-in-out var(--d) infinite}
+.scrib.thin{stroke-width:2.6;stroke:var(--sage)}
+@keyframes draw{0%{stroke-dashoffset:100}30%,72%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+.spark{fill:#fff;transform-box:fill-box;transform-origin:center;animation:twinkle 3.2s ease-in-out var(--d) infinite}
+@keyframes twinkle{0%,100%{transform:scale(0) rotate(0)}40%,60%{transform:scale(1) rotate(45deg)}}
+.splash-in{transform-box:fill-box;transform-origin:center;transform:scale(0) rotate(-12deg)}
+body.ready .splash-in{animation:splat 1.1s cubic-bezier(.2,1.5,.4,1) .35s forwards}
+@keyframes splat{to{transform:none}}
+.art .person{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:bottom center;filter:drop-shadow(0 26px 34px rgba(10,14,5,.5));-webkit-mask-image:linear-gradient(#000 84%,transparent);mask-image:linear-gradient(#000 84%,transparent);opacity:0;transform:translateY(40px);transition:opacity 1s ease .55s,transform 1.2s cubic-bezier(.16,1,.3,1) .55s,translate .6s cubic-bezier(.2,.8,.2,1)}
+body.ready .art .person{opacity:1;transform:none}
+.art .ph{position:absolute;inset:auto 10% 0;height:80%;border-radius:24px 24px 0 0}
+.hero-visual .coords{bottom:-26px}
+
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
   .loader,.grain,#net,#spot{display:none}
+  .splash-in,.drop,.spark{transform:none}
+  .scrib{stroke-dashoffset:0}
+  .art .person{opacity:1;transform:none}
   h1 .line>span,h2.split .w,.skill-row .pills span{transform:none;opacity:1;filter:none}
 }
 </style>
@@ -465,19 +489,67 @@ h1 .line>span{transition-timing-function:cubic-bezier(.16,1,.3,1)}
       </div>
     </div>
     <div class="hero-visual reveal">
-      <div class="badge" aria-hidden="true">
-        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
-          <text><textPath href="#circ">Customer support &#x2022; Social media &#x2022; Dhaka &#x2022;</textPath></text></svg>
-        <div class="core"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></div>
-      </div>
-      <div class="portrait-frame">
-        <div class="portrait">
-          <img src="images/hero-portrait.png" alt="Portrait of Sadiqul Tamzid Shihan" data-ph="hero-portrait.png">
-        </div>
+      <div class="art" id="art">
+        <svg class="splash" viewBox="0 0 500 625" aria-hidden="true">
+          <defs>
+            <filter id="rough" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="1">
+                <animate attributeName="seed" values="1;2;3;4;5" dur=".8s" repeatCount="indefinite" calcMode="discrete"/>
+              </feTurbulence>
+              <feDisplacementMap in="SourceGraphic" scale="16"/>
+            </filter>
+            <filter id="boil" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="1" seed="1">
+                <animate attributeName="seed" values="1;2;3" dur=".45s" repeatCount="indefinite" calcMode="discrete"/>
+              </feTurbulence>
+              <feDisplacementMap in="SourceGraphic" scale="4"/>
+            </filter>
+          </defs>
+
+          <!-- paint splash -->
+          <g class="layer splash-in" data-depth="10">
+            <path class="blob" filter="url(#rough)" transform="translate(-50,20) scale(1.2)" d="M250,70 C330,66 410,110 430,190 C452,276 420,360 350,410 C282,458 190,456 128,410 C62,360 44,270 74,192 C104,112 170,74 250,70Z">
+              <animate attributeName="d" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"
+                values="M250,70 C330,66 410,110 430,190 C452,276 420,360 350,410 C282,458 190,456 128,410 C62,360 44,270 74,192 C104,112 170,74 250,70Z;
+                        M262,62 C350,80 420,130 440,210 C458,290 400,370 340,420 C270,470 170,440 118,392 C64,340 58,250 90,178 C124,104 190,50 262,62Z;
+                        M240,80 C320,56 400,96 424,176 C446,256 440,350 370,404 C300,456 200,470 134,420 C70,370 30,290 66,206 C96,130 168,98 240,80Z;
+                        M250,70 C330,66 410,110 430,190 C452,276 420,360 350,410 C282,458 190,456 128,410 C62,360 44,270 74,192 C104,112 170,74 250,70Z"/>
+            </path>
+            <circle class="drop" cx="452" cy="196" r="13" style="--d:0s"/>
+            <circle class="drop" cx="478" cy="240" r="6" style="--d:.4s"/>
+            <circle class="drop" cx="52" cy="470" r="11" style="--d:.8s"/>
+            <circle class="drop" cx="30" cy="430" r="5" style="--d:1.2s"/>
+            <circle class="drop" cx="420" cy="560" r="8" style="--d:1.6s"/>
+            <circle class="drop" cx="96" cy="150" r="7" style="--d:2s"/>
+          </g>
+
+          <!-- offset outline -->
+          <g class="layer" data-depth="22">
+            <path class="outline" filter="url(#boil)" transform="translate(-20,0) scale(1.2)" d="M262,62 C350,80 420,130 440,210 C458,290 400,370 340,420 C270,470 170,440 118,392 C64,340 58,250 90,178 C124,104 190,50 262,62Z">
+              <animate attributeName="d" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"
+                values="M262,62 C350,80 420,130 440,210 C458,290 400,370 340,420 C270,470 170,440 118,392 C64,340 58,250 90,178 C124,104 190,50 262,62Z;
+                        M240,80 C320,56 400,96 424,176 C446,256 440,350 370,404 C300,456 200,470 134,420 C70,370 30,290 66,206 C96,130 168,98 240,80Z;
+                        M250,70 C330,66 410,110 430,190 C452,276 420,360 350,410 C282,458 190,456 128,410 C62,360 44,270 74,192 C104,112 170,74 250,70Z;
+                        M262,62 C350,80 420,130 440,210 C458,290 400,370 340,420 C270,470 170,440 118,392 C64,340 58,250 90,178 C124,104 190,50 262,62Z"/>
+            </path>
+          </g>
+
+          <!-- hand-drawn scribbles -->
+          <g class="layer" data-depth="34" filter="url(#boil)">
+            <path class="scrib" pathLength="100" style="--d:0s" d="M38,128 C22,80 86,52 116,86 C146,120 92,150 80,116 C68,82 126,58 160,76 C190,92 176,118 160,112"/>
+            <path class="scrib" pathLength="100" style="--d:1.2s" d="M418,118 l10,-26 M446,132 l24,-16 M454,166 l28,-2"/>
+            <path class="scrib" pathLength="100" style="--d:2.4s" d="M402,330 l22,-16 l-4,26 l22,-16 l-4,26 l22,-16"/>
+            <path class="scrib thin" pathLength="100" style="--d:.6s" d="M60,560 C140,530 230,590 320,560 C380,540 420,560 450,548"/>
+            <path class="scrib thin" pathLength="100" style="--d:3s" d="M30,300 C10,270 40,240 66,262 C92,284 62,316 40,300"/>
+            <path class="spark" style="--d:0s" d="M372,60 l5,15 l15,5 l-15,5 l-5,15 l-5,-15 l-15,-5 l15,-5Z"/>
+            <path class="spark" style="--d:1.5s" d="M70,372 l4,11 l11,4 l-11,4 l-4,11 l-4,-11 l-11,-4 l11,-4Z"/>
+            <path class="spark" style="--d:2.6s" d="M470,440 l3,9 l9,3 l-9,3 l-3,9 l-3,-9 l-9,-3 l9,-3Z"/>
+          </g>
+        </svg>
+
+        <img class="person layer" data-depth="-6" src="images/hero-cutout.webp" alt="Sadiqul Tamzid Shihan" data-ph="hero-cutout.webp" width="799" height="1176" fetchpriority="high">
       </div>
       <div class="coords">23.7509&#xB0; N &#xB7; 90.4227&#xB0; E &#x2014; DHAKA &#xB7; <span id="clock"></span></div>
-      <div class="chip a">Order issue resolved <small>Customer &amp; logistics in sync</small></div>
-      <div class="chip b">English &#xB7; Bangla <small>Professional &#xB7; Native</small></div>
     </div>
   </div>
 </section>
@@ -899,11 +971,11 @@ if (fine && !reduce) {
     btn.addEventListener('mouseleave', () => btn.style.transform = '');
   });
 
-  // subtle parallax on the portrait
-  const pv = document.querySelector('.portrait-frame');
+  // layered parallax on the hero art (splash, outline, scribbles, person move at different depths)
+  const layers = [...document.querySelectorAll('#art .layer')];
   addEventListener('mousemove', e => {
     const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-    pv.style.transform = `translate(${x * -14}px,${y * -10}px)`;
+    layers.forEach(l => { const d = +l.dataset.depth || 0; l.style.translate = `${x * d}px ${y * d * .7}px`; });
   });
 }
 
